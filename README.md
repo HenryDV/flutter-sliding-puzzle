@@ -1,16 +1,42 @@
-# mi_primera_app
+# Sliding Puzzle – Flutter Game
 
-A new Flutter project.
+A simple and modern sliding puzzle game built with Flutter.  
+You can choose between three difficulty levels (3x3, 4x4, 5x5) and try to reorder the tiles until the board is complete.
 
-## Getting Started
+---
 
-This project is a starting point for a Flutter application.
+## Overview
 
-A few resources to get you started if this is your first Flutter project:
+Sliding Puzzle is a classic number puzzle game where one tile space is empty and you slide the other tiles into that space to restore the correct numeric order.
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+This project was created as a practice app to learn:
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+- Flutter layout and navigation
+- State management with `StatefulWidget`
+- Basic animations (`AnimatedPositioned`, `AnimationController`, `ScaleTransition`)
+
+---
+
+## Features
+
+- Clean, simple UI using Material Design
+- Three difficulty levels:
+  - **Easy** – 3x3 board
+  - **Normal** – 4x4 board
+  - **Hard** – 5x5 board
+- Classic sliding puzzle mechanics with one empty tile
+- Animated tile movement:
+  - Smooth sliding between positions
+  - Scale effect on the last moved tile
+- Main menu with difficulty selector
+- Buttons to restart the game or return to the main menu after winning
+
+---
+
+## Tech Stack
+
+- **Flutter**
+- **Dart**
+- **Material Design**
+
+---
